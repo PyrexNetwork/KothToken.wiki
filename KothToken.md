@@ -10,7 +10,7 @@
 <li>Download the latest <strong>KothToken.jar</strong> from the <a href="https://www.spigotmc.org/resources/kothtoken.122685/">Spigot</a> page.</li>
 <li>Place the <strong>KothToken.jar</strong> file into your server's <code inline="">plugins/</code> folder.</li>
 <li>Restart your server to generate the <strong>config.yml</strong> file.</li>
-<li>(Optional) Install <strong>PlaceholderAPI</strong> to enable placeholders.</li>
+<li>(Dependency) Install <strong>PlaceholderAPI</strong> to enable placeholders.</li>
 <li>Configure the plugin by editing the <code inline="">config.yml</code> in <code inline="">plugins/KothToken/</code>.</li>
 <li>Reload or restart your server for changes to take effect.</li>
 </ol>
