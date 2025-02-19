@@ -1,7 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>KothToken Wiki</h1>
-<h1>![](https://cdn.discordapp.com/attachments/1206908041912385536/1341870518675963975/WikiForGithub.png?ex=67b791ce&is=67b6404e&hm=e1a06dc2048b79d1adaafa7441b9aea07f3678bd552d41d59ae34a8b320d389b&)</h1>
 <h2>📌 Introduction</h2>
 <p><strong>KothToken</strong> is a custom plugin designed for Minecraft servers running version <strong>1.18.2</strong>. This plugin introduces a <strong>Koth Token System</strong>, allowing players to earn and use tokens. These tokens can be used in shops or as a currency alternative. The plugin is <strong>fully open-source</strong> and <strong>free to use</strong>.</p>
 <p>🌍 <strong>Spigot Resource Page:</strong> <a href="https://www.spigotmc.org/resources/kothtoken.122685/">KothToken on Spigot</a></p>
