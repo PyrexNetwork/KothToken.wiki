@@ -73,9 +73,10 @@ scoreboard:
 
 ## 📌 Permissions
 
-| Permission        | Description                                                    |
-| ----------------- | -------------------------------------------------------------- |
-| `kothtoken.admin` | Allows access to all admin commands (add, remove, set, reload) |
+| Permission               | Description                                            |
+| -----------------        | ------------------------------------------------------ |
+| `kothtoken.admin.manage` | Allows access to all admin commands (add, remove, set) |
+| `kothtoken.admin.reload` | Allows to reload the plugin without an issue.          |
 
 ## 📌 Future Updates
 
