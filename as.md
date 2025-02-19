@@ -1,1 +1,0 @@
-![](https://cdn.discordapp.com/attachments/1206908041912385536/1341870518675963975/WikiForGithub.png?ex=67b791ce&is=67b6404e&hm=e1a06dc2048b79d1adaafa7441b9aea07f3678bd552d41d59ae34a8b320d389b&)
