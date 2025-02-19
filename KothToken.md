@@ -28,10 +28,10 @@ Command | Description | Permission
 -- | -- | --
 /kothtoken help | Displays the help menu | N/A
 /kothtoken balance | Check your current token balance | N/A
-/kothtoken add <player> <amount> | Add tokens to a player | kothtoken.admin
-/kothtoken remove <player> <amount> | Remove tokens from a player | kothtoken.admin
-/kothtoken set <player> <amount> | Set a player’s token balance | kothtoken.admin
-/kothtoken reload | Reloads the plugin configuration | kothtoken.admin
+/kothtoken add <player> <amount> | Add tokens to a player | kothtoken.admin.manage
+/kothtoken remove <player> <amount> | Remove tokens from a player | kothtoken.admin.manage
+/kothtoken set <player> <amount> | Set a player’s token balance | kothtoken.admin.manage
+/kothtoken reload | Reloads the plugin configuration | kothtoken.admin.reload
 /kothtoken version | Shows the plugin version | N/A
 
 
