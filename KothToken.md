@@ -26,7 +26,7 @@
 
 Command | Description | Permission
 -- | -- | --
-/kothtoken | Displays the help menu | N/A
+/kothtoken help | Displays the help menu | N/A
 /kothtoken balance | Check your current token balance | N/A
 /kothtoken add <player> <amount> | Add tokens to a player | kothtoken.admin
 /kothtoken remove <player> <amount> | Remove tokens from a player | kothtoken.admin
