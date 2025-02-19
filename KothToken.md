@@ -12,7 +12,7 @@
 <li>Restart your server to generate the <strong>config.yml</strong> file.</li>
 <li>(Dependency) Install <strong>PlaceholderAPI</strong> to enable placeholders.</li>
 <li>Configure the plugin by editing the <code inline="">config.yml</code> in <code inline="">plugins/KothToken/</code>.</li>
-<li>Use _/kothtoken reload_ for changes to take effect.</li>
+<li>Use **/kothtoken reload** for changes to take effect.</li>
 </ol>
 <h2>⚙️ Features</h2>
 <p>✅ <strong>Token System</strong> – Players can earn, check, and spend Koth Tokens.
