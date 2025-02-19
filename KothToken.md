@@ -7,7 +7,7 @@
 <p>🔗 <strong>GitHub Repository:</strong> <a href="https://github.com/PyrexNetwork/KothToken">KothToken on GitHub</a></p>
 <h2>📥 Installation</h2>
 <ol>
-<li>Download the latest <strong>KothToken.jar</strong> from the <a href="https://github.com/PyrexNetwork/KothToken/releases">Releases</a> page.</li>
+<li>Download the latest <strong>KothToken.jar</strong> from the <a href="https://www.spigotmc.org/resources/kothtoken.122685/">Spigot</a> page.</li>
 <li>Place the <strong>KothToken.jar</strong> file into your server's <code inline="">plugins/</code> folder.</li>
 <li>Restart your server to generate the <strong>config.yml</strong> file.</li>
 <li>(Optional) Install <strong>PlaceholderAPI</strong> to enable placeholders.</li>
